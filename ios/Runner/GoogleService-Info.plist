@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CLIENT_ID</key>
+	<string>728463023816-f5dvh58qb3liinko4i8u4bbe8akpleod.apps.googleusercontent.com</string>
+	<key>REVERSED_CLIENT_ID</key>
+	<string>com.googleusercontent.apps.728463023816-f5dvh58qb3liinko4i8u4bbe8akpleod</string>
+	<key>API_KEY</key>
+	<string>AIzaSyCDpUu81N9n5SPPalhcMPvCVa0mSCFbzd8</string>
+	<key>GCM_SENDER_ID</key>
+	<string>728463023816</string>
+	<key>PLIST_VERSION</key>
+	<string>1</string>
+	<key>BUNDLE_ID</key>
+	<string>com.example.disasterManagement</string>
+	<key>PROJECT_ID</key>
+	<string>hackathon-prohect</string>
+	<key>STORAGE_BUCKET</key>
+	<string>hackathon-prohect.firebasestorage.app</string>
+	<key>IS_ADS_ENABLED</key>
+	<false></false>
+	<key>IS_ANALYTICS_ENABLED</key>
+	<false></false>
+	<key>IS_APPINVITE_ENABLED</key>
+	<true></true>
+	<key>IS_GCM_ENABLED</key>
+	<true></true>
+	<key>IS_SIGNIN_ENABLED</key>
+	<true></true>
+	<key>GOOGLE_APP_ID</key>
+	<string>1:728463023816:ios:77371b71e28d6e05a58ffd</string>
+</dict>
+</plist>

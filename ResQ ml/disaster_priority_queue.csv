@@ -1,0 +1,6 @@
+rank,disaster_type,description,location,severity_level,severity_label,confidence,priority_score,timestamp
+1,fire,"Building collapsed, people trapped under rubble, bleeding injuries, need immediate help!","Downtown Mumbai, MG Road",4,CRITICAL - Immediate Response Required,0.896,408.96,2025-11-25T00:30:55.707169
+2,earthquake,"People stuck in elevator, building shaking, help needed urgently","Delhi NCR, Gurgaon Sector 29",4,CRITICAL - Immediate Response Required,0.89,408.9,2025-11-25T00:30:55.768661
+3,flood,"Water levels rising rapidly, need evacuation support now! Critical situation","Kerala District, Alappuzha",4,CRITICAL - Immediate Response Required,0.864,408.64,2025-11-25T00:30:55.737862
+4,medicine,"Need medical supplies for injured, no immediate danger, stable condition",Chennai General Hospital,0,MINIMAL - Informational Only,0.808,8.08,2025-11-25T00:30:55.799320
+5,others,"Power restored, situation under control, all safe","Bangalore, Whitefield Area",0,MINIMAL - Informational Only,0.742,7.42,2025-11-25T00:30:55.829730
